@@ -15,3 +15,8 @@ https://bitluni.net/esp32camtimelapse
 
 
 https://tsaith.github.io/combine-images-into-a-video-with-python-3-and-opencv-3.html
+
+# link to the other instructions 
+
+
+https://raikkulenz.kapsi.fi/saehkoe.php
