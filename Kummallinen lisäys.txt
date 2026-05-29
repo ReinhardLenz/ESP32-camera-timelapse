@@ -1,0 +1,17 @@
+// lisäys
+
+WiFi.begin(ssid,password);
+
+while (WiFi.status() !=WL_CONNECTED){
+  delay(500);
+  Serial.print(".");
+  }
+  Serial.println("");
+  Serial.println("WiFI connected");
+
+  startCameraServer();
+
+  Serial.print("Camera ready! Use 'https://");
+  Serial.print(WiFi.localIP());
+  Serial.println("' to connect");
+//lisäys loppu
